@@ -1,0 +1,56 @@
+# Build directories
+build/
+build*/
+out/
+cmake-build-*/
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+CMakeScripts/
+Testing/
+Makefile
+cmake_install.cmake
+install_manifest.txt
+compile_commands.json
+CTestTestfile.cmake
+_deps/
+
+# Compiled object files / binaries
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.so.*
+*.dylib
+*.dll
+*.exe
+*.out
+
+# Executables produced by this project (adjust names as needed)
+lob_engine
+lob_tests
+lob_stress_test
+lob_benchmark
+
+# Debug / profiling artifacts
+*.dSYM/
+*.pdb
+callgrind.out.*
+perf.data*
+*.prof
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Logs
+*.log
+
+# Package manager artifacts (if used)
+vcpkg_installed/
+conan.lock
